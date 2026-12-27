@@ -47,7 +47,7 @@ function draw(){
    const sourceName=decodeURIComponent(x.f.split('/').pop().split(/[?#]/)[0]);
    const plName=plFiles[sourceName];
    if(plName){
-    const plUrl='https://github.com/rysiekuk/Overlearn_Bootcamp/blob/main/'+plName;
+    const plUrl='https://raw.githubusercontent.com/rysiekuk/Overlearn_Bootcamp/main/'+encodeURIComponent(plName);
     const plLink=el('a','🇵🇱 Plik _PL.txt',p);plLink.href=plUrl;plLink.target='_blank';plLink.rel='noopener';plLink.style.color='#d00000';plLink.style.fontWeight='600';p.append('  ');
    }
   }
