@@ -33,7 +33,13 @@ function draw(){
   const a=el('article','',m),lab=el('label','',a),c=el('input','',lab);c.type='checkbox';c.checked=!!done[x.id];a.className=c.checked?'done':'';
   lab.append(' '+x.n+'. '+x.t);c.onchange=()=>{done[x.id]=c.checked;save();draw()};
   const d=el('details','',a);el('summary','Ustawienia',d);x.i.forEach(s=>el('p',s,d));const p=el('p','',a);
-  [['▶ Otwórz w MCW',x.u],['📄 Plik '+x.f.split('.').pop().toUpperCase(),x.f]].forEach(([t,u])=>{if(u){const k=el('a',t,p);k.href=u;k.target='_blank';k.rel='noopener';p.append('  ')}})})})}
+  [['▶ Otwórz w MCW',x.u],['📄 Plik '+x.f.split('.').pop().toUpperCase(),x.f]].forEach(([t,u])=>{if(u){const k=el('a',t,p);k.href=u;k.target='_blank';k.rel='noopener';p.append('  ')}});
+  // Lekcja 1: jawny link do polskiego pliku siostrzanego dla każdego JSON.
+  if(l.n==='Lesson 1' && /\.json(?:[?#].*)?$/i.test(x.f)){
+   const plUrl=x.f.replace(/\.json(?=([?#]|$))/i,'_PL.json');
+   const plLink=el('a','🇵🇱 Plik _PL.json',p);plLink.style.color='#d00000';plLink.href=plUrl;plLink.target='_blank';plLink.rel='noopener';p.append('  ');
+  }
+ })})}
 $('q').oninput=draw;draw();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>
