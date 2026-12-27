@@ -23,6 +23,12 @@ let cur=0,done={};try{done=JSON.parse(localStorage.getItem(K))||{};cur=+localSto
 if(!D[cur])cur=0;
 const $=id=>document.getElementById(id),el=(t,x,p)=>{const e=document.createElement(t);if(x)e.textContent=x;p&&p.append(e);return e};
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(done));localStorage.setItem(K+'-l',cur)}catch(e){}};
+function copyPL(f,btn){
+ const txt=fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>d.flatMap(g=>g[1]).join(String.fromCharCode(10)));
+ const ok=()=>{btn.textContent='✔ Skopiowano – wklej w „Upload or Input”'},no=()=>{btn.textContent='✖ Nie udało się skopiować'};
+ try{navigator.clipboard.write([new ClipboardItem({'text/plain':txt.then(t=>new Blob([t],{type:'text/plain'}))})]).then(ok,no)}
+ catch(e){txt.then(t=>navigator.clipboard.writeText(t)).then(ok,no)}
+}
 function draw(){
  const q=$('q').value.trim().toLowerCase(),m=$('m'),n=$('n');m.textContent=n.textContent='';
  D.forEach((l,i)=>{const it=l.e.filter(x=>x.id),b=el('button',l.n+' '+it.filter(x=>done[x.id]).length+'/'+it.length,n);
@@ -33,7 +39,9 @@ function draw(){
   const a=el('article','',m),lab=el('label','',a),c=el('input','',lab);c.type='checkbox';c.checked=!!done[x.id];a.className=c.checked?'done':'';
   lab.append(' '+x.n+'. '+x.t);c.onchange=()=>{done[x.id]=c.checked;save();draw()};
   const d=el('details','',a);el('summary','Ustawienia',d);x.i.forEach(s=>el('p',s,d));const p=el('p','',a);
-  [['▶ Otwórz w MCW',x.u],['📄 Plik '+x.f.split('.').pop().toUpperCase(),x.f],['🇵🇱 Wersja polska',x.pl]].forEach(([t,u])=>{if(u){const k=el('a',t,p);k.href=u;k.target='_blank';k.rel='noopener';if(x.pl&&u===x.pl)k.className='pl';p.append('  ')}})})})}
+  [['▶ Otwórz w MCW',x.u],['📄 Plik '+x.f.split('.').pop().toUpperCase(),x.f],['🇵🇱 Wersja polska',x.pl]].forEach(([t,u])=>{if(u){const k=el('a',t,p);k.href=u;k.target='_blank';k.rel='noopener';if(x.pl&&u===x.pl)k.className='pl';p.append('  ')}});
+  if(x.pl){const w=el('p','',a),c=el('button','📋 Kopiuj listę PL',w);c.onclick=()=>copyPL(x.pl,c);w.append('  ');
+   const k=el('a','Otwórz trener MCW',w);k.href='https://morsecode.world/international/trainer/words.html';k.target='_blank';k.rel='noopener'}})})}
 $('q').oninput=draw;draw();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>
