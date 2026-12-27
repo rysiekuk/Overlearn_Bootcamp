@@ -1,0 +1,210 @@
+[
+  [
+    "A",
+    [
+      "ACH WOZ",
+      "AHA HERB",
+      "AUTOR POTEM"
+    ]
+  ],
+  [
+    "B",
+    [
+      "BUT LIS",
+      "BYLE WUJ",
+      "BYK TRZY"
+    ]
+  ],
+  [
+    "C",
+    [
+      "CEL PRAD",
+      "CHOC DAR",
+      "CHORY CENA"
+    ]
+  ],
+  [
+    "D",
+    [
+      "DUZO TA",
+      "DUZY DESKA",
+      "DOSTAC ARTYSTA"
+    ]
+  ],
+  [
+    "E",
+    [
+      "EACH ONE",
+      "EFEKT EUROPA",
+      "EFHW SPADAC"
+    ]
+  ],
+  [
+    "F",
+    [
+      "FILM LECZ",
+      "FAKT DOM",
+      "FRANK NAWET"
+    ]
+  ],
+  [
+    "G",
+    [
+      "GROB LATA",
+      "GOSC CZUC",
+      "GALAZ DZIS"
+    ]
+  ],
+  [
+    "H",
+    [
+      "HERB TAKI",
+      "HASLO DOSC",
+      "HEJ TRZEJ"
+    ]
+  ],
+  [
+    "I",
+    [
+      "I WPOL",
+      "ICH CHLEB",
+      "ISTOTA SPORT"
+    ]
+  ],
+  [
+    "J",
+    [
+      "JAKI SOWA",
+      "JAKO TERAZ",
+      "JAZDA BAC"
+    ]
+  ],
+  [
+    "K",
+    [
+      "KOSCI KTORY",
+      "KLUB CICHO",
+      "KTOZ STYCZEN"
+    ]
+  ],
+  [
+    "L",
+    [
+      "LODZ SENS",
+      "LEKKI FARBA",
+      "LAKA STOPA"
+    ]
+  ],
+  [
+    "M",
+    [
+      "MROK SLUB",
+      "MECZ DLON",
+      "MAZ BOGATY"
+    ]
+  ],
+  [
+    "N",
+    [
+      "NASZ JAK",
+      "NOZ TYLE",
+      "NARAZ RANO"
+    ]
+  ],
+  [
+    "O",
+    [
+      "OCZY METR",
+      "OGOL DUCH",
+      "OPLATA CHLOP"
+    ]
+  ],
+  [
+    "P",
+    [
+      "PAN TEGO",
+      "POKI BRAK",
+      "POZNO TRAWA"
+    ]
+  ],
+  [
+    "Q",
+    [
+      "QUIET DACH",
+      "QUAKE ZYWY",
+      "QUARTER WROG"
+    ]
+  ],
+  [
+    "R",
+    [
+      "RAD CIEN",
+      "RZAD KROL",
+      "RAZY JESIEN"
+    ]
+  ],
+  [
+    "S",
+    [
+      "SKORA TOWAR",
+      "SEKS SLON",
+      "SZEF TOTEZ"
+    ]
+  ],
+  [
+    "T",
+    [
+      "TNX FER",
+      "TWOJ ROK",
+      "TATO TRESC"
+    ]
+  ],
+  [
+    "U",
+    [
+      "UBOGI WODNY",
+      "UCIEC SERCE",
+      "UPRAWIAC DNO"
+    ]
+  ],
+  [
+    "V",
+    [
+      "VIDEO GORA",
+      "VACATION WAGA",
+      "VACCINE SMAK"
+    ]
+  ],
+  [
+    "W",
+    [
+      "WALKA OBA",
+      "WOBEC TY",
+      "WROGI WSTYD"
+    ]
+  ],
+  [
+    "X",
+    [
+      "XENIA, OS",
+      "XEROX MOZLIWE",
+      "XANADU MARKA"
+    ]
+  ],
+  [
+    "Y",
+    [
+      "YACHT CIOS",
+      "YAGI ALFABET",
+      "YEARLY POLITYKA"
+    ]
+  ],
+  [
+    "Z",
+    [
+      "ZAB TANI",
+      "ZAS TYP",
+      "ZYCIE SLUCHAC"
+    ]
+  ]
+]
