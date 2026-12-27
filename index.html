@@ -34,21 +34,21 @@ function draw(){
   lab.append(' '+x.n+'. '+x.t);c.onchange=()=>{done[x.id]=c.checked;save();draw()};
   const d=el('details','',a);el('summary','Ustawienia',d);x.i.forEach(s=>el('p',s,d));const p=el('p','',a);
   [['▶ Otwórz w MCW',x.u],['📄 Plik '+x.f.split('.').pop().toUpperCase(),x.f]].forEach(([t,u])=>{if(u){const k=el('a',t,p);k.href=u;k.target='_blank';k.rel='noopener';p.append('  ')}});
-  // Lesson 1: link only to Polish sibling TXT files that exist in the GitHub repository.
-  if(l.n==='Lesson 1' && /\.json(?:[?#].*)?$/i.test(x.f)){
+  // Polish TXT files hosted in the GitHub repository (Lesson 1 only).
+  if(l.n==='Lesson 1'){
+   const sourceName=decodeURIComponent(x.f.split('/').pop().split(/[?#]/)[0]).toLowerCase();
    const plFiles={
-    '2-3Ltr Words 2 PROJECT OVERLEARN.json':'2-3Ltr_Words_2_PROJECT_OVERLEARN_PL.txt',
-    '2-Words 1 PROJECT OVERLEARN.json':'2-Words_1_PROJECT_OVERLEARN_PL.txt',
-    '2-Words 2 PROJECT OVERLEARN.json':'2-Words_2_PROJECT_OVERLEARN_PL.txt',
+    '2-3ltr words 2 project overlearn.json':'2-3Ltr_Words_2_PROJECT_OVERLEARN_PL.txt',
+    '2-words 1 project overlearn.json':'2-Words_1_PROJECT_OVERLEARN_PL.txt',
+    '2-words 2 project overlearn.json':'2-Words_2_PROJECT_OVERLEARN_PL.txt',
     '3-4 letter words 1.json':'OverLearn_3-4_letter_words_1_PL.txt',
-    '4-Ltr Words 1 PROJECT OVERLEARN.json':'4-Ltr_Words_1_PROJECT_OVERLEARN_PL.txt',
-    'OverLearn 2-3 letter words 4.json':'OverLearn_2-3_letter_words_4_PL.txt'
+    '4-ltr words 1 project overlearn.json':'4-Ltr_Words_1_PROJECT_OVERLEARN_PL.txt',
+    'overlearn 2-3 letter words 4.json':'OverLearn_2-3_letter_words_4_PL.txt'
    };
-   const sourceName=decodeURIComponent(x.f.split('/').pop().split(/[?#]/)[0]);
    const plName=plFiles[sourceName];
    if(plName){
-    const plUrl='https://raw.githubusercontent.com/rysiekuk/Overlearn_Bootcamp/main/'+encodeURIComponent(plName);
-    const plLink=el('a','🇵🇱 Plik _PL.txt',p);plLink.href=plUrl;plLink.target='_blank';plLink.rel='noopener';plLink.style.color='#d00000';plLink.style.fontWeight='600';p.append('  ');
+    const plUrl='https://raw.githubusercontent.com/rysiekuk/Overlearn_Bootcamp/main/'+plName;
+    const plLink=el('a','🇵🇱 '+plName,p);plLink.href=plUrl;plLink.target='_blank';plLink.rel='noopener';plLink.style.color='#d00000';plLink.style.fontWeight='600';p.append('  ');
    }
   }
  })})}
