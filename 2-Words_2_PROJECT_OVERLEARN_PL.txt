@@ -2,209 +2,209 @@
   [
     "A",
     [
-      "ACH WOZ",
-      "AHA HERB",
-      "AUTOR POTEM"
+      "ALE JAJA",
+      "AKT SLUBU",
+      "AZ DWA"
     ]
   ],
   [
     "B",
     [
-      "BUT LIS",
-      "BYLE WUJ",
-      "BYK TRZY"
+      "BIC PIANE",
+      "BYC SOBA",
+      "BOL ZEBA"
     ]
   ],
   [
     "C",
     [
-      "CEL PRAD",
-      "CHOC DAR",
-      "CHORY CENA"
+      "CEL PAL",
+      "COS NOWEGO",
+      "CZY TAK"
     ]
   ],
   [
     "D",
     [
-      "DUZO TA",
-      "DUZY DESKA",
-      "DOSTAC ARTYSTA"
+      "DNO OKA",
+      "DAJ SPOKOJ",
+      "DWA KOTY"
     ]
   ],
   [
     "E",
     [
-      "EACH ONE",
-      "EFEKT EUROPA",
-      "EFHW SPADAC"
+      "EKO DOM",
+      "ERA LODU",
+      "ECH TAM"
     ]
   ],
   [
     "F",
     [
-      "FILM LECZ",
-      "FAKT DOM",
-      "FRANK NAWET"
+      "FAJNY GOSC",
+      "FIRMA KRZAK",
+      "FILM AKCJI"
     ]
   ],
   [
     "G",
     [
-      "GROB LATA",
-      "GOSC CZUC",
-      "GALAZ DZIS"
+      "GRA SLOW",
+      "GAZ ZIEMNY",
+      "GDZIE TAM"
     ]
   ],
   [
     "H",
     [
-      "HERB TAKI",
-      "HASLO DOSC",
-      "HEJ TRZEJ"
+      "HEJ TAM",
+      "HOT DOG",
+      "HIT LATA"
     ]
   ],
   [
     "I",
     [
-      "I WPOL",
-      "ICH CHLEB",
-      "ISTOTA SPORT"
+      "I TYLE",
+      "ILE LAT",
+      "IDZ SPAC"
     ]
   ],
   [
     "J",
     [
-      "JAKI SOWA",
-      "JAKO TERAZ",
-      "JAZDA BAC"
+      "JAK NIC",
+      "JUZ CZAS",
+      "JA TEZ"
     ]
   ],
   [
     "K",
     [
-      "KOSCI KTORY",
-      "KLUB CICHO",
-      "KTOZ STYCZEN"
+      "KOT PERSKI",
+      "KROMKA CHLEBA",
+      "KTO TAM"
     ]
   ],
   [
     "L",
     [
-      "LODZ SENS",
-      "LEKKI FARBA",
-      "LAKA STOPA"
+      "LEW MORSKI",
+      "LOT PTAKA",
+      "LEJ WODE"
     ]
   ],
   [
     "M",
     [
-      "MROK SLUB",
-      "MECZ DLON",
-      "MAZ BOGATY"
+      "MUR BETON",
+      "MAM DOSC",
+      "MOJ DOM"
     ]
   ],
   [
     "N",
     [
-      "NASZ JAK",
-      "NOZ TYLE",
-      "NARAZ RANO"
+      "NO COS",
+      "NIE MA",
+      "NA RAZIE"
     ]
   ],
   [
     "O",
     [
-      "OCZY METR",
-      "OGOL DUCH",
-      "OPLATA CHLOP"
+      "O RANY",
+      "OKO CYKLONU",
+      "ON SAM"
     ]
   ],
   [
     "P",
     [
-      "PAN TEGO",
-      "POKI BRAK",
-      "POZNO TRAWA"
+      "PAN TADEUSZ",
+      "PAS RUCHU",
+      "PO CO"
     ]
   ],
   [
     "Q",
     [
-      "QUIET DACH",
-      "QUAKE ZYWY",
-      "QUARTER WROG"
+      "QRM SILNY",
+      "QSB DUZE",
+      "QRP RZADZI"
     ]
   ],
   [
     "R",
     [
-      "RAD CIEN",
-      "RZAD KROL",
-      "RAZY JESIEN"
+      "RAZ DWA",
+      "ROG OBFITOSCI",
+      "ROK SZKOLNY"
     ]
   ],
   [
     "S",
     [
-      "SKORA TOWAR",
-      "SEKS SLON",
-      "SZEF TOTEZ"
+      "SER BIALY",
+      "SOL ZIEMI",
+      "STO LAT"
     ]
   ],
   [
     "T",
     [
-      "TNX FER",
-      "TWOJ ROK",
-      "TATO TRESC"
+      "TAK JEST",
+      "TO ON",
+      "TEN SAM"
     ]
   ],
   [
     "U",
     [
-      "UBOGI WODNY",
-      "UCIEC SERCE",
-      "UPRAWIAC DNO"
+      "UCHO IGLY",
+      "UL PSZCZOL",
+      "UWAGA PIES"
     ]
   ],
   [
     "V",
     [
-      "VIDEO GORA",
-      "VACATION WAGA",
-      "VACCINE SMAK"
+      "VAT ZERO",
+      "VETO SEJMU",
+      "VOX POPULI"
     ]
   ],
   [
     "W",
     [
-      "WALKA OBA",
-      "WOBEC TY",
-      "WROGI WSTYD"
+      "WOZ DRABINIASTY",
+      "WAZ BOA",
+      "WUJ SAM"
     ]
   ],
   [
     "X",
     [
-      "XENIA, OS",
-      "XEROX MOZLIWE",
-      "XANADU MARKA"
+      "XYL DZWONI",
+      "XYL WOLA",
+      "XERO DOWODU"
     ]
   ],
   [
     "Y",
     [
-      "YACHT CIOS",
-      "YAGI ALFABET",
-      "YEARLY POLITYKA"
+      "YETI ISTNIEJE",
+      "YES SIR",
+      "YERBA MATE"
     ]
   ],
   [
     "Z",
     [
-      "ZAB TANI",
-      "ZAS TYP",
-      "ZYCIE SLUCHAC"
+      "ZLY PIES",
+      "ZAB MADROSCI",
+      "ZYC WIECZNIE"
     ]
   ]
 ]
