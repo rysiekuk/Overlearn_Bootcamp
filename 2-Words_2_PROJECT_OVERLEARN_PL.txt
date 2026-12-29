@@ -1,210 +1,28 @@
 [
-  [
-    "A",
-    [
-      "ALE JAJA",
-      "AKT SLUBU",
-      "AZ DWA"
-    ]
-  ],
-  [
-    "B",
-    [
-      "BIC PIANE",
-      "BYC SOBA",
-      "BOL ZEBA"
-    ]
-  ],
-  [
-    "C",
-    [
-      "CEL PAL",
-      "COS NOWEGO",
-      "CZY TAK"
-    ]
-  ],
-  [
-    "D",
-    [
-      "DNO OKA",
-      "DAJ SPOKOJ",
-      "DWA KOTY"
-    ]
-  ],
-  [
-    "E",
-    [
-      "EKO DOM",
-      "ERA LODU",
-      "ECH TAM"
-    ]
-  ],
-  [
-    "F",
-    [
-      "FAJNY GOSC",
-      "FIRMA KRZAK",
-      "FILM AKCJI"
-    ]
-  ],
-  [
-    "G",
-    [
-      "GRA SLOW",
-      "GAZ ZIEMNY",
-      "GDZIE TAM"
-    ]
-  ],
-  [
-    "H",
-    [
-      "HEJ TAM",
-      "HOT DOG",
-      "HIT LATA"
-    ]
-  ],
-  [
-    "I",
-    [
-      "I TYLE",
-      "ILE LAT",
-      "IDZ SPAC"
-    ]
-  ],
-  [
-    "J",
-    [
-      "JAK NIC",
-      "JUZ CZAS",
-      "JA TEZ"
-    ]
-  ],
-  [
-    "K",
-    [
-      "KOT PERSKI",
-      "KROMKA CHLEBA",
-      "KTO TAM"
-    ]
-  ],
-  [
-    "L",
-    [
-      "LEW MORSKI",
-      "LOT PTAKA",
-      "LEJ WODE"
-    ]
-  ],
-  [
-    "M",
-    [
-      "MUR BETON",
-      "MAM DOSC",
-      "MOJ DOM"
-    ]
-  ],
-  [
-    "N",
-    [
-      "NO COS",
-      "NIE MA",
-      "NA RAZIE"
-    ]
-  ],
-  [
-    "O",
-    [
-      "O RANY",
-      "OKO CYKLONU",
-      "ON SAM"
-    ]
-  ],
-  [
-    "P",
-    [
-      "PAN TADEUSZ",
-      "PAS RUCHU",
-      "PO CO"
-    ]
-  ],
-  [
-    "Q",
-    [
-      "QRM SILNY",
-      "QSB DUZE",
-      "QRP RZADZI"
-    ]
-  ],
-  [
-    "R",
-    [
-      "RAZ DWA",
-      "ROG OBFITOSCI",
-      "ROK SZKOLNY"
-    ]
-  ],
-  [
-    "S",
-    [
-      "SER BIALY",
-      "SOL ZIEMI",
-      "STO LAT"
-    ]
-  ],
-  [
-    "T",
-    [
-      "TAK JEST",
-      "TO ON",
-      "TEN SAM"
-    ]
-  ],
-  [
-    "U",
-    [
-      "UCHO IGLY",
-      "UL PSZCZOL",
-      "UWAGA PIES"
-    ]
-  ],
-  [
-    "V",
-    [
-      "VAT ZERO",
-      "VETO SEJMU",
-      "VOX POPULI"
-    ]
-  ],
-  [
-    "W",
-    [
-      "WOZ DRABINIASTY",
-      "WAZ BOA",
-      "WUJ SAM"
-    ]
-  ],
-  [
-    "X",
-    [
-      "XYL DZWONI",
-      "XYL WOLA",
-      "XERO DOWODU"
-    ]
-  ],
-  [
-    "Y",
-    [
-      "YETI ISTNIEJE",
-      "YES SIR",
-      "YERBA MATE"
-    ]
-  ],
-  [
-    "Z",
-    [
-      "ZLY PIES",
-      "ZAB MADROSCI",
-      "ZYC WIECZNIE"
-    ]
-  ]
+  ["A", ["ALE JAJA | ALE JAJA", "AKT SLUBU | AKT ŚLUBU", "AZ DWA | AŻ DWA"]],
+  ["B", ["BIC PIANE | BIĆ PIANĘ", "BYC SOBA | BYĆ SOBĄ", "BOL ZEBA | BÓL ZĘBA"]],
+  ["C", ["CEL PAL | CEL PAL", "COS NOWEGO | COŚ NOWEGO", "CZY TAK | CZY TAK"]],
+  ["D", ["DNO OKA | DNO OKA", "DAJ SPOKOJ | DAJ SPOKÓJ", "DWA KOTY | DWA KOTY"]],
+  ["E", ["EKO DOM | EKO DOM", "ERA LODU | ERA LODU", "ECH TAM | ECH TAM"]],
+  ["F", ["FAJNY GOSC | FAJNY GOŚĆ", "FIRMA KRZAK | FIRMA KRZAK", "FILM AKCJI | FILM AKCJI"]],
+  ["G", ["GRA SLOW | GRA SŁÓW", "GAZ ZIEMNY | GAZ ZIEMNY", "GDZIE TAM | GDZIE TAM"]],
+  ["H", ["HEJ TAM | HEJ TAM", "HOT DOG | HOT DOG", "HIT LATA | HIT LATA"]],
+  ["I", ["I TYLE | I TYLE", "ILE LAT | ILE LAT", "IDZ SPAC | IDŹ SPAĆ"]],
+  ["J", ["JAK NIC | JAK NIC", "JUZ CZAS | JUŻ CZAS", "JA TEZ | JA TEŻ"]],
+  ["K", ["KOT PERSKI | KOT PERSKI", "KROMKA CHLEBA | KROMKA CHLEBA", "KTO TAM | KTO TAM"]],
+  ["L", ["LEW MORSKI | LEW MORSKI", "LOT PTAKA | LOT PTAKA", "LEJ WODE | LEJ WODĘ"]],
+  ["M", ["MUR BETON | MUR BETON", "MAM DOSC | MAM DOŚĆ", "MOJ DOM | MÓJ DOM"]],
+  ["N", ["NO COS | NO COŚ", "NIE MA | NIE MA", "NA RAZIE | NA RAZIE"]],
+  ["O", ["O RANY | O RANY", "OKO CYKLONU | OKO CYKLONU", "ON SAM | ON SAM"]],
+  ["P", ["PAN TADEUSZ | PAN TADEUSZ", "PAS RUCHU | PAS RUCHU", "PO CO | PO CO"]],
+  ["Q", ["QRM SILNY | QRM SILNY", "QSB DUZE | QSB DUŻE", "QRP RZADZI | QRP RZĄDZI"]],
+  ["R", ["RAZ DWA | RAZ DWA", "ROG OBFITOSCI | RÓG OBFITOŚCI", "ROK SZKOLNY | ROK SZKOLNY"]],
+  ["S", ["SER BIALY | SER BIAŁY", "SOL ZIEMI | SÓL ZIEMI", "STO LAT | STO LAT"]],
+  ["T", ["TAK JEST | TAK JEST", "TO ON | TO ON", "TEN SAM | TEN SAM"]],
+  ["U", ["UCHO IGLY | UCHO IGŁY", "UL PSZCZOL | UL PSZCZÓŁ", "UWAGA PIES | UWAGA PIES"]],
+  ["V", ["VAT ZERO | VAT ZERO", "VETO SEJMU | VETO SEJMU", "VOX POPULI | VOX POPULI"]],
+  ["W", ["WOZ DRABINIASTY | WÓZ DRABINIASTY", "WAZ BOA | WĄŻ BOA", "WUJ SAM | WUJ SAM"]],
+  ["X", ["XYL DZWONI | XYL DZWONI", "XYL WOLA | XYL WOŁA", "XERO DOWODU | XERO DOWODU"]],
+  ["Y", ["YETI ISTNIEJE | YETI ISTNIEJE", "YES SIR | YES SIR", "YERBA MATE | YERBA MATE"]],
+  ["Z", ["ZLY PIES | ZŁY PIES", "ZAB MADROSCI | ZĄB MĄDROŚCI", "ZYC WIECZNIE | ŻYĆ WIECZNIE"]]
 ]
