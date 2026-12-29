@@ -1,210 +1,28 @@
 [
-  [
-    "A",
-    [
-      "AZ IM",
-      "ALE IZ",
-      "ACH IM"
-    ]
-  ],
-  [
-    "B",
-    [
-      "BEZ DAR",
-      "BY KURA",
-      "BA SLAD"
-    ]
-  ],
-  [
-    "C",
-    [
-      "CEL DO",
-      "CZY DANE",
-      "CZYN FALA"
-    ]
-  ],
-  [
-    "D",
-    [
-      "DO WAGA",
-      "DWA RAZ",
-      "DUCH WIEC"
-    ]
-  ],
-  [
-    "E",
-    [
-      "EGO NAD",
-      "EGO RAZY",
-      "EASY CZUC"
-    ]
-  ],
-  [
-    "F",
-    [
-      "FB",
-      "FILM NIM",
-      "FIX TYLE"
-    ]
-  ],
-  [
-    "G",
-    [
-      "GO TE",
-      "GDY IZ",
-      "GO ALBO"
-    ]
-  ],
-  [
-    "H",
-    [
-      "HERB LUK",
-      "HEJ SPAC",
-      "HEJ SWIAT"
-    ]
-  ],
-  [
-    "I",
-    [
-      "I COZ",
-      "IZ NIZ",
-      "ILE OBOZ"
-    ]
-  ],
-  [
-    "J",
-    [
-      "JEST FAKT",
-      "JUZ PROCZ",
-      "JAKO IM"
-    ]
-  ],
-  [
-    "K",
-    [
-      "KRAJ ITP",
-      "KROL BRON",
-      "KROK CIEN"
-    ]
-  ],
-  [
-    "L",
-    [
-      "LEWO GO",
-      "LAKA CO",
-      "LODZ TEN"
-    ]
-  ],
-  [
-    "M",
-    [
-      "MALY GO",
-      "MY GRAC",
-      "MIOD NASZ"
-    ]
-  ],
-  [
-    "N",
-    [
-      "NOS MI",
-      "NAJ KIJ",
-      "NOWA DYM"
-    ]
-  ],
-  [
-    "O",
-    [
-      "OP IZ",
-      "ONO IM",
-      "ON MIEC"
-    ]
-  ],
-  [
-    "P",
-    [
-      "POL CHEC",
-      "PAN COS",
-      "PSE QRS"
-    ]
-  ],
-  [
-    "Q",
-    [
-      "QTH IZ",
-      "QUIT TAKI",
-      "QUICK JAK"
-    ]
-  ],
-  [
-    "R",
-    [
-      "RST IM",
-      "ROK DOM",
-      "RYZ REKA"
-    ]
-  ],
-  [
-    "S",
-    [
-      "SA WLOS",
-      "SIE TO",
-      "STO DOSC"
-    ]
-  ],
-  [
-    "T",
-    [
-      "TOM TOR",
-      "TEZ LATO",
-      "TAK TYP"
-    ]
-  ],
-  [
-    "U",
-    [
-      "US TAM",
-      "USA CZYZ",
-      "UP TEREN"
-    ]
-  ],
-  [
-    "V",
-    [
-      "VERY CIOS",
-      "VOLT MOCNY",
-      "VICE GRUPA"
-    ]
-  ],
-  [
-    "W",
-    [
-      "WAZ MA?",
-      "WOLA NIC",
-      "WODA DAC"
-    ]
-  ],
-  [
-    "X",
-    [
-      "XYL WZOR",
-      "XMAS WASZ",
-      "XRAY CEBULA"
-    ]
-  ],
-  [
-    "Y",
-    [
-      "YOU CZY",
-      "YES PLACIC",
-      "YIELD SZEF"
-    ]
-  ],
-  [
-    "Z",
-    [
-      "ZLE ZAL",
-      "ZABA CHLOP",
-      "ZAS METR"
-    ]
-  ]
+  ["A", ["AZ STRACH", "ALE HECA", "ACH TY"]],
+  ["B", ["BEZ WAD", "BY ZYC", "BA NAWET"]],
+  ["C", ["CEL PODROZY", "CZY DZIS", "CZYN SPOLECZNY"]],
+  ["D", ["DO DOMU", "DWA RAZY", "DUCH GOR"]],
+  ["E", ["EGO SZEFA", "ECHO GLOSU", "ERA CYFR"]],
+  ["F", ["FB SYGNAL", "FILM AKCJI", "FAKT FAKTEM"]],
+  ["G", ["GORA LODOWA", "GDY PADA", "GOL DNIA"]],
+  ["H", ["HERB MIASTA", "HEJ TY", "HEJ SWIAT"]],
+  ["I", ["I COZ", "IZ TAK", "ILE OSOB"]],
+  ["J", ["JEST FAKT", "JUZ PO", "JAK NIGDY"]],
+  ["K", ["KRAJ RAD", "KROL LEW", "KROK DALEJ"]],
+  ["L", ["LEWA REKA", "LAKA KWIATOW", "LODZ PODWODNA"]],
+  ["M", ["MALY KROK", "MY GRAMY", "MIOD PSZCZELI"]],
+  ["N", ["NOS PSA", "NA ZDROWIE", "NOWA ERA"]],
+  ["O", ["OP JAN", "ONO SPI", "ON WIE"]],
+  ["P", ["POL ROKU", "PAN DOMU", "PSE QRS"]],
+  ["Q", ["QTH KRAKOW", "QSL POCZTA", "QSO UDANE"]],
+  ["R", ["RST OK", "ROK SMOKA", "RWACA REKA"]],
+  ["S", ["SA TU", "SIE ROBI", "STO LAT"]],
+  ["T", ["TOM PIERWSZY", "TEZ TAK", "TAK JEST"]],
+  ["U", ["US SKARBOWY", "UCHO IGIELNE", "UPAL LATEM"]],
+  ["V", ["VERY FB", "VAT ZWROT", "VICE PREZES"]],
+  ["W", ["WAZ BOA", "WOLA WALKI", "WODA SODOWA"]],
+  ["X", ["XYL WOLA", "XMAS BLISKO", "XERO DOKUMENTU"]],
+  ["Y", ["YETI ZYJE", "YACHT KLUB", "YOGA RANO"]],
+  ["Z", ["ZLE WIESCI", "ZABA SKACZE", "ZA METR"]]
 ]
