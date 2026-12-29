@@ -24,7 +24,7 @@ if(!D[cur])cur=0;
 const $=id=>document.getElementById(id),el=(t,x,p)=>{const e=document.createElement(t);if(x)e.textContent=x;p&&p.append(e);return e};
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(done));localStorage.setItem(K+'-l',cur)}catch(e){}};
 function copyPL(f,btn){
- const txt=fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>d.flatMap(g=>g[1]).join(String.fromCharCode(10)));
+ const txt=fetch(f).then(r=>{if(!r.ok)throw 0;return r.text()});
  const ok=()=>{btn.textContent='✔ Skopiowano – wklej w „Upload or Input”'},no=()=>{btn.textContent='✖ Nie udało się skopiować'};
  try{navigator.clipboard.write([new ClipboardItem({'text/plain':txt.then(t=>new Blob([t],{type:'text/plain'}))})]).then(ok,no)}
  catch(e){txt.then(t=>navigator.clipboard.writeText(t)).then(ok,no)}
