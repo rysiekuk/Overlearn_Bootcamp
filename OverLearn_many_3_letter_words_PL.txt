@@ -1,0 +1,23 @@
+[
+  ["A", ["{ABY | ABY}", "{ACH | ACH}", "{AHA | AHA}", "{AKT | AKT}", "{ALE | ALE}", "{ANI | ANI}"]],
+  ["B", ["{BAC | BAĆ}", "{BAR | BAR}", "{BEZ | BEZ}", "{BIC | BIĆ}", "{BOB | BOB}", "{BOG | BÓG}", "{BOK | BOK}", "{BOL | BÓL}", "{BUT | BUT}", "{BYC | BYĆ}", "{BYK | BYK}"]],
+  ["C", ["{CEL | CEL}", "{COS | COŚ}", "{COZ | CÓŻ}", "{CZY | CZY}"]],
+  ["D", ["{DAC | DAĆ}", "{DAR | DAR}", "{DLA | DLA}", "{DNO | DNO}", "{DOL | DÓŁ}", "{DOM | DOM}", "{DWA | DWA}", "{DYM | DYM}"]],
+  ["E", ["{EGO | EGO}"]],
+  ["G", ["{GAZ | GAZ}", "{GDY | GDY}", "{GES | GĘŚ}", "{GRA | GRA}"]],
+  ["H", ["{HEJ | HEJ}"]],
+  ["I", ["{ICH | ICH}", "{ILE | ILE}", "{ISC | IŚĆ}", "{ITP | ITP}"]],
+  ["J", ["{JAK | JAK}", "{JAN | JAN}", "{JEJ | JEJ}", "{JUZ | JUŻ}"]],
+  ["K", ["{KAT | KAT}", "{KIJ | KIJ}", "{KON | KOŃ}", "{KOT | KOT}", "{KTO | KTO}"]],
+  ["L", ["{LAS | LAS}", "{LEB | ŁEB}", "{LEK | LEK}", "{LEW | LEW}", "{LIS | LIS}", "{LOD | LÓD}", "{LOS | LOS}", "{LOT | LOT}", "{LUB | LUB}", "{LUD | LUD}", "{LUK | ŁUK}"]],
+  ["M", ["{MAJ | MAJ}", "{MAZ | MĄŻ}", "{MOC | MOC}", "{MOJ | MÓJ}", "{MUR | MUR}"]],
+  ["N", ["{NAD | NAD}", "{NAJ | NAJ}", "{NIC | NIC}", "{NIE | NIE}", "{NIM | NIM}", "{NIZ | NIŻ}", "{NOC | NOC}", "{NOS | NOS}", "{NOZ | NÓŻ}"]],
+  ["O", ["{OBA | OBA}", "{OCH | OCH}", "{OKO | OKO}", "{ONA | ONA}", "{ONE | ONE}", "{ONI | ONI}", "{ONO | ONO}", "{OTO | OTO}", "{OWO | OWO}"]],
+  ["P", ["{PAN | PAN}", "{PAS | PAS}", "{PAT | PAT}", "{PIC | PIĆ}", "{POD | POD}", "{POL | PÓL}"]],
+  ["R", ["{RAD | RAD}", "{RAK | RAK}", "{RAZ | RAZ}", "{ROG | RÓG}", "{ROK | ROK}", "{RYZ | RYŻ}"]],
+  ["S", ["{SAD | SĄD}", "{SAM | SAM}", "{SEN | SEN}", "{SER | SER}", "{SIE | SIĘ}", "{SOK | SOK}", "{SOL | SÓL}", "{SOS | SOS}", "{STO | STO}", "{SYN | SYN}"]],
+  ["T", ["{TAK | TAK}", "{TAM | TAM}", "{TEN | TEN}", "{TEZ | TEŻ}", "{TOM | TOM}", "{TON | TON}", "{TOR | TOR}", "{TUZ | TUŻ}", "{TYL | TYŁ}", "{TYP | TYP}"]],
+  ["U", ["{USA | USA}"]],
+  ["W", ["{WAZ | WĄŻ}", "{WOZ | WÓZ}", "{WUJ | WUJ}"]],
+  ["Z", ["{ZAB | ZĄB}", "{ZAL | ŻAL}", "{ZAS | ZAŚ}", "{ZLY | ZŁY}", "{ZLE | ŹLE}", "{ZYC | ŻYĆ}", "{ZYD | ŻYD}", "{ZZA | ZZA}"]]
+]
