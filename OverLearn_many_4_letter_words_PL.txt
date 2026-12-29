@@ -1,0 +1,23 @@
+[
+  ["A", ["{ALBO | ALBO}", "{ALEZ | ALEŻ}", "{ATAK | ATAK}", "{AZJA | AZJA}"]],
+  ["B", ["{BADZ | BĄDŹ}", "{BANK | BANK}", "{BIEC | BIEC}", "{BIEG | BIEG}", "{BLAD | BŁĄD}", "{BOZE | BOŻE}", "{BRAC | BRAĆ}", "{BRAK | BRAK}", "{BRAT | BRAT}", "{BREW | BREW}", "{BRON | BROŃ}", "{BYLE | BYLE}", "{BYLO | BYŁO}", "{BYLY | BYŁY}"]],
+  ["C", ["{CALY | CAŁY}", "{CELU | CELU}", "{CENA | CENA}", "{CHEC | CHĘĆ}", "{CHOC | CHOĆ}", "{CIEN | CIEŃ}", "{CIOS | CIOS}", "{CZAS | CZAS}", "{CZUC | CZUĆ}", "{CZYM | CZYM}", "{CZYN | CZYN}", "{CZYZ | CZYŻ}"]],
+  ["D", ["{DACH | DACH}", "{DANE | DANE}", "{DANY | DANY}", "{DLON | DŁOŃ}", "{DOSC | DOŚĆ}", "{DUCH | DUCH}", "{DUZO | DUŻO}", "{DUZY | DUŻY}", "{DWAJ | DWAJ}", "{DWOR | DWÓR}", "{DZIS | DZIŚ}"]],
+  ["F", ["{FAKT | FAKT}", "{FALA | FALA}", "{FILM | FILM}"]],
+  ["G", ["{GDYZ | GDYŻ}", "{GEST | GEST}", "{GLAB | GŁĄB}", "{GLOD | GŁÓD}", "{GLOS | GŁOS}", "{GORA | GÓRA}", "{GOSC | GOŚĆ}", "{GRAC | GRAĆ}", "{GROB | GRÓB}"]],
+  ["H", ["{HERB | HERB}"]],
+  ["I", ["{IDEA | IDEA}", "{IGLA | IGŁA}", "{IMIE | IMIĘ}", "{INNY | INNY}"]],
+  ["J", ["{JAJO | JAJO}", "{JAKI | JAKI}", "{JAKO | JAKO}", "{JEGO | JEGO}", "{JESC | JEŚĆ}", "{JEST | JEST}"]],
+  ["K", ["{KARA | KARA}", "{KAWA | KAWA}", "{KINO | KINO}", "{KLUB | KLUB}", "{KOGO | KOGO}", "{KOLO | KOŁO}", "{KOSC | KOŚĆ}", "{KOSZ | KOSZ}", "{KOZA | KOZA}", "{KRAJ | KRAJ}", "{KREW | KREW}", "{KROK | KROK}", "{KROL | KRÓL}", "{KRWI | KRWI}", "{KTOS | KTOŚ}", "{KTOZ | KTÓŻ}", "{KULA | KULA}", "{KULT | KULT}", "{KURA | KURA}", "{KURS | KURS}"]],
+  ["L", ["{LADA | LADA}", "{LAKA | ŁĄKA}", "{LATA | LATA}", "{LATO | LATO}", "{LECZ | LECZ}", "{LEWO | LEWO}", "{LEWY | LEWY}", "{LINA | LINA}", "{LISC | LIŚĆ}", "{LIST | LIST}", "{LODZ | ŁÓDŹ}", "{LUTY | LUTY}"]],
+  ["M", ["{MAKA | MĄKA}", "{MALO | MAŁO}", "{MALY | MAŁY}", "{MAMA | MAMA}", "{MAPA | MAPA}", "{MARY | MARY}", "{MASA | MASA}", "{MECZ | MECZ}", "{METR | METR}", "{MGLA | MGŁA}", "{MIAL | MIAŁ}", "{MIEC | MIEĆ}", "{MILO | MIŁO}", "{MILY | MIŁY}", "{MIMO | MIMO}", "{MIOD | MIÓD}", "{MOCZ | MOCZ}", "{MOJE | MOJE}", "{MOST | MOST}", "{MOWA | MOWA}", "{MOZE | MOŻE}", "{MOZG | MÓZG}", "{MROK | MROK}", "{MYSL | MYŚL}", "{MYSZ | MYSZ}"]],
+  ["N", ["{NASZ | NASZ}", "{NIBY | NIBY}", "{NIKT | NIKT}", "{NOGA | NOGA}", "{NOWA | NOWA}", "{NOWO | NOWO}", "{NOWY | NOWY}"]],
+  ["O", ["{OBAJ | OBAJ}", "{OBCY | OBCY}", "{OBOK | OBOK}", "{OBOZ | OBÓZ}", "{OCZY | OCZY}", "{OGOL | OGÓŁ}", "{OGON | OGON}", "{OKNO | OKNO}", "{OLEJ | OLEJ}", "{OMAL | OMAL}", "{ORAZ | ORAZ}", "{OSMY | ÓSMY}", "{OTOZ | OTÓŻ}", "{OWAD | OWAD}", "{OWCA | OWCA}", "{OWOC | OWOC}"]],
+  ["P", ["{PANI | PANI}", "{PARA | PARA}", "{PARK | PARK}", "{PIEC | PIĘĆ}", "{PIES | PIES}", "{PIWO | PIWO}", "{PLAC | PLAC}", "{PLAN | PLAN}", "{PLEC | PŁEĆ}", "{PLYN | PŁYN}", "{POKI | PÓKI}", "{POLE | POLE}", "{PORA | PORA}", "{PORT | PORT}", "{POZA | POZA}", "{PRAD | PRĄD}", "{PRZY | PRZY}", "{PTAK | PTAK}"]],
+  ["R", ["{RADA | RADA}", "{RANA | RANA}", "{RANO | RANO}", "{RASA | RASA}", "{RAZY | RAZY}", "{REKA | RĘKA}", "{ROLA | ROLA}", "{ROZA | RÓŻA}", "{RUCH | RUCH}", "{RYBA | RYBA}", "{RZAD | RZĄD}", "{RZYM | RZYM}"]],
+  ["S", ["{SALA | SALA}", "{SEKS | SEKS}", "{SENS | SENS}", "{SIEC | SIEĆ}", "{SILA | SIŁA}", "{SKAD | SKĄD}", "{SLAD | ŚLAD}", "{SLON | SŁOŃ}", "{SLUB | ŚLUB}", "{SMAK | SMAK}", "{SOBA | SOBĄ}", "{SOWA | SOWA}", "{SPAC | SPAĆ}", "{SPOD | SPÓD}", "{SPOR | SPÓR}", "{SSAK | SSAK}", "{STAC | STAĆ}", "{STAD | STĄD}", "{STAN | STAN}", "{STAW | STAW}", "{STOL | STÓŁ}", "{STYL | STYL}", "{SUMA | SUMA}", "{SWOJ | SWÓJ}", "{SZEF | SZEF}", "{SZUM | SZUM}"]],
+  ["T", ["{TAKI | TAKI}", "{TANI | TANI}", "{TATO | TATO}", "{TEGO | TEGO}", "{TEMU | TEMU}", "{TLUM | TŁUM}", "{TRZY | TRZY}", "{TWOJ | TWÓJ}", "{TYLE | TYLE}"]],
+  ["U", ["{UCHA | UCHA}", "{UCHO | UCHO}", "{UDAC | UDAĆ}", "{UNIA | UNIA}", "{USTA | USTA}", "{UZYC | UŻYĆ}"]],
+  ["W", ["{WADA | WADA}", "{WAGA | WAGA}", "{WASZ | WASZ}", "{WIEC | WIĘC}", "{WIEK | WIEK}", "{WIES | WIEŚ}", "{WILK | WILK}", "{WINA | WINA}", "{WINO | WINO}", "{WLOS | WŁOS}", "{WODA | WODA}", "{WODZ | WÓDZ}", "{WOLA | WOLA}", "{WPOL | WPÓŁ}", "{WRAZ | WRAZ}", "{WROG | WRÓG}", "{WZOR | WZÓR}"]],
+  ["Z", ["{ZABA | ŻABA}", "{ZART | ŻART}", "{ZBYT | ZBYT}", "{ZEBY | ŻEBY}", "{ZERO | ZERO}", "{ZIMA | ZIMA}", "{ZNAC | ZNAĆ}", "{ZNAD | ZNAD}", "{ZNAK | ZNAK}", "{ZNOW | ZNÓW}", "{ZONA | ŻONA}", "{ZUPA | ZUPA}", "{ZYSK | ZYSK}", "{ZYWY | ŻYWY}"]]
+]
