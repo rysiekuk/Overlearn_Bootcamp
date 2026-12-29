@@ -1,0 +1,28 @@
+[
+    ["A", ["{AZ DO DNA | AŻ DO DNA}", "{ALE TU LAD | ALE TU ŁAD}"]],
+    ["B", ["{BYL TU KOT | BYŁ TU KOT}", "{BOL TO ZLO | BÓL TO ZŁO}"]],
+    ["C", ["{CO TAM MASZ | CO TAM MASZ}", "{CZY TO TY | CZY TO TY}"]],
+    ["D", ["{DAJ MI ZNAC | DAJ MI ZNAĆ}", "{DOM NA WSI | DOM NA WSI}"]],
+    ["E", ["{EH TEN LOS | EH TEN LOS}", "{EMU MA DZIOB | EMU MA DZIÓB}"]],
+    ["F", ["{FAJNY TEN DOM | FAJNY TEN DOM}", "{FOKA JE RYBY | FOKA JE RYBY}"]],
+    ["G", ["{GDZIE MOJ KOT | GDZIE MÓJ KOT}", "{GRA NAM BAS | GRA NAM BAS}"]],
+    ["H", ["{HEJ CO TAM | HEJ CO TAM}", "{HUK ZA OKNEM | HUK ZA OKNEM}"]],
+    ["I", ["{IDE DO DOMU | IDĘ DO DOMU}", "{ILE MASZ LAT | ILE MASZ LAT}"]],
+    ["J", ["{JA TU SPIE | JA TU ŚPIĘ}", "{JUZ JEST NOC | JUŻ JEST NOC}"]],
+    ["K", ["{KOT PIJE MLEKO | KOT PIJE MLEKO}", "{KTO TU BYL | KTO TU BYŁ}"]],
+    ["L", ["{LIS MA NORE | LIS MA NORĘ}", "{LUBIE TEN KLUB | LUBIĘ TEN KLUB}"]],
+    ["M", ["{MAM NOWY KLUCZ | MAM NOWY KLUCZ}", "{MOJ PIES SPI | MÓJ PIES ŚPI}"]],
+    ["N", ["{NIE MA SPRAWY | NIE MA SPRAWY}", "{NA DWORZE MROZ | NA DWORZE MRÓZ}"]],
+    ["O", ["{ON MA PSA | ON MA PSA}", "{OKNO NA SAD | OKNO NA SAD}"]],
+    ["P", ["{PIJE CIEPLY SOK | PIJĘ CIEPŁY SOK}", "{PO CO TO | PO CO TO}"]],
+    ["Q", ["{QSO Z ANGLIA | QSO Z ANGLIĄ}", "{QRP DA RADE | QRP DA RADĘ}"]],
+    ["R", ["{RYZ NA OBIAD | RYŻ NA OBIAD}", "{ROK ZA ROKIEM | ROK ZA ROKIEM}"]],
+    ["S", ["{SER I SOL | SER I SÓL}", "{SYN IDZIE SPAC | SYN IDZIE SPAĆ}"]],
+    ["T", ["{TO NIE ZART | TO NIE ŻART}", "{TAK TU CICHO | TAK TU CICHO}"]],
+    ["U", ["{UL PELEN PSZCZOL | UL PEŁEN PSZCZÓŁ}", "{UCZ SIE CW | UCZ SIĘ CW}"]],
+    ["V", ["{VAT NA SER | VAT NA SER}", "{VIP MA BILET | VIP MA BILET}"]],
+    ["W", ["{WUJ MA WOZ | WUJ MA WÓZ}", "{WIEJE ZIMNY WIATR | WIEJE ZIMNY WIATR}"]],
+    ["Y", ["{YAGI NA DACHU | YAGI NA DACHU}", "{YETI LUBI SNIEG | YETI LUBI ŚNIEG}"]],
+    ["Z", ["{ZUPA Z DYNI | ZUPA Z DYNI}", "{ZABA JE MUCHY | ŻABA JE MUCHY}"]]
+  ]
+  
